@@ -1,0 +1,7 @@
+{
+  "name": " Kannada Cinema Evolution Chatbot",
+  "description": "A chatbot that provides information and answers questions about the history and evolution of Kannada cinema, also known as Sandalwood.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
